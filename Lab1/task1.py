@@ -6,6 +6,7 @@ b = int(input("Enter second number :"))
 
 # Arithimatic operations
 
+print("Aritimatic Operations")
 print("Addition of ",a," and ",b," : ",a+b)
 print("Subtraction of ",a," and ",b," : ",a-b)
 print("Multipication of ",a," and ",b," : ",a*b)
@@ -13,3 +14,17 @@ print("Divide of ",a," and ",b," : ",a/b)
 print("Modulus or Remainder of ",a," and ",b," : ",a%b)
 print("Exponention or power of ",a," and ",b," : ",a**b)
 print("Floor Division of ",a," and ",b," : ",a//b) # rounds off the result to nearest whole number
+print("-"*50)
+# Logical Operations
+
+print("Logical AND: and", a > 5 and b < 5)
+print("Logical OR: or", a > 5 or b < 5)
+print("Logical NOT: not", not(a > 5 and b < 5))
+
+print("-"*50)
+
+
+# Relational Operations
+
+ 
+
