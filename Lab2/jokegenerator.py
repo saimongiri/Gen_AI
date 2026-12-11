@@ -3,7 +3,10 @@ from urllib3 import response
 
 BASE_URL = "https://api.chucknorris.io/jokes"
 
+
+# Function to generate joke randomly or as categories 
 def get_random_jokes(category=None):
+    # created dict if category available then params need to store category
     params ={}
     if category:
         params["category"] = category
