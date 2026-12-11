@@ -7,6 +7,7 @@ url = "https://api.chucknorris.io/jokes/random"
 # Error Handling using Try catch and Except model
 try: # If any error occurs it goes to except to raise flag
     response = requests.get(url,timeout=10)
+    # Raise exception for unsuccessful HTTP status codes
     response.raise_for_status()
 
     data = response.json()
