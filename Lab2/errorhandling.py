@@ -29,3 +29,6 @@ except requests.exceptions.HTTPError as error:
 # Gives error when Request failed to procced
 except requests.exceptions.RequestException as error:
     print("Request Exception : ", error)
+
+except ValueError:
+    print("Invalid JSON response")
