@@ -12,6 +12,10 @@ joke_cache = TTLCache(
     ttl=60
 )
 
+# LRU ,LFU and FIFO 
+# IT uses maxsize only to store and remove when new info gets into
+# Cache memory
+
 # Thread-safe cache access
 cache_lock = RLock()
 
